@@ -9,7 +9,7 @@ This document describes all new features and changes in the release. The format 
 
 <!-- towncrier release notes start -->
 
-## [v4.2.0 (2026-11-18)](https://github.com/nautobot/nautobot-app-chatops/releases/tag/v4.2.0)
+## [v4.2.0 (2026-12-15)](https://github.com/nautobot/nautobot-app-chatops/releases/tag/v4.2.0)
 
 ### Breaking Changes
 
