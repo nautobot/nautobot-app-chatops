@@ -9,6 +9,17 @@ This document describes all new features and changes in the release. The format 
 
 <!-- towncrier release notes start -->
 
+## [v4.2.1 (2027-01-01)](https://github.com/nautobot/nautobot-app-chatops/releases/tag/v4.2.1)
+
+### Dependencies
+
+- [#460](https://github.com/nautobot/nautobot-app-chatops/issues/460) - Updated range of permitted `protobuf` versions to unblock usage of newer `cloudvision` and `cryptography` versions.
+
+### Housekeeping
+
+- [#458](https://github.com/nautobot/nautobot-app-chatops/issues/458) - Added a CI step to verify that the dependencies of this App are compatible with the dependencies of nautobot-ssot.
+- [#472](https://github.com/nautobot/nautobot-app-chatops/issues/472) - Updating CODEOWNERS
+
 ## [v4.2.0 (2026-12-15)](https://github.com/nautobot/nautobot-app-chatops/releases/tag/v4.2.0)
 
 ### Breaking Changes
